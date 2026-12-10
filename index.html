@@ -1,0 +1,709 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="google-site-verification" content="Gjijv3anlRMg_FKOfDOx6ALoAv-qM8CoWgxR_XkW53o" />
+
+    <title>AI Tools Directory</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+<header class="main-header">
+
+    <div class="header-content">
+
+        <h1>AI Tools Directory<span>.</span></h1>
+
+        <nav class="header-nav">
+            <a href="#categories">Categories</a>
+            <a href="#featured">Explore Tools</a>
+        </nav>
+<button id="themeToggle" onclick="toggleDarkMode()">
+    Dark Mode
+</button>
+
+    </div>
+
+</header>
+
+    <main>
+
+        
+
+<!-- Hero Search Section -->
+<section class="search-section">
+
+    <p class="hero-label">AI TOOLS DIRECTORY / DISCOVER</p>
+
+    <h2>
+        DISCOVER THE POWER OF AI.
+        <br>
+        FIND YOUR NEXT TOOL.
+    </h2>
+
+    <p class="hero-description">
+        Explore powerful AI tools for writing, coding,
+        research, creativity, and productivity.
+    </p>
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search AI tools for your everyday needs..."
+            oninput="searchTools()"
+        >
+
+        <button onclick="searchTools()">Search</button>
+
+    </div>
+
+</section>
+
+
+
+        <!-- Categories Section -->
+        <section class="categories" id="categories">
+            <h2>Explore Categories</h2>
+
+           
+<div class="category-list">
+
+    <div class="category" onclick="filterCategory('')">
+        All Categories
+    </div>
+
+    <div class="category" onclick="filterCategory('Accounting')">
+        Accounting
+    </div>
+
+    <div class="category" onclick="filterCategory('Agriculture')">
+        Agriculture
+    </div>
+
+    <div class="category" onclick="filterCategory('Education')">
+        Education
+    </div>
+
+    <div class="category" onclick="filterCategory('Healthcare')">
+        Healthcare
+    </div>
+
+    <div class="category" onclick="filterCategory('Writing')">
+        AI Writing
+    </div>
+
+    <div class="category" onclick="filterCategory('AI Image')">
+        AI Image
+    </div>
+
+    <div class="category" onclick="filterCategory('AI Video')">
+        AI Video
+    </div>
+
+    <div class="category" onclick="filterCategory('AI Coding')">
+        AI Coding
+    </div>
+
+    <div class="category" onclick="filterCategory('AI Search')">
+        AI Search
+    </div>
+
+    <div class="category" onclick="filterCategory('AI Productivity')">
+        AI Productivity
+    </div>
+
+    <div class="category" onclick="filterCategory('AI Voice & Music')">
+        AI Voice & Music
+    </div>
+
+</div>
+
+        </section>
+
+        <!-- Featured Tools Section -->
+        <section class="featured" id="featured">
+
+          <h2>Featured AI Tools</h2>
+
+<div class="filter-buttons">
+
+    <button onclick="showAllTools()">All Tools</button>
+
+    <button id="favoriteFilter" type="button">
+        My Favorites
+    </button>
+
+</div>
+<p id="toolCount">Showing 4 AI Tools</p>
+            <div class="tool-list">
+
+                
+<div class="tool-card"
+     data-name="Plantix"
+     data-category="Agriculture">
+
+    <div class="tool-card-top">
+        <img class="tool-logo-img"
+     src="https://logoapi.sh/icon/plantix.net.svg"
+     alt="Plantix Logo">
+        <span class="pricing-badge check-price">Check Price</span>
+    </div>
+
+    <h3>Plantix</h3>
+
+    <p>AI-powered plant disease detection and crop advice.</p>
+
+    <button class="favorite-btn" type="button">
+        ☆ Add to Favorites
+    </button>
+
+    <p><strong>Category:</strong> Agriculture</p>
+    <button class="view-details-btn"
+        onclick="openToolDetails('Plantix')">
+    View Details
+</button>
+
+    <a href="https://plantix.net/" target="_blank">
+        Visit Website
+    </a>
+</div>
+
+
+
+<div class="tool-card"
+     data-name="QuickBooks"
+     data-category="Accounting">
+
+    <div class="tool-card-top">
+        <img class="tool-logo-img"
+             src="https://logoapi.sh/icon/quickbooks.intuit.com.svg"
+             alt="QuickBooks Logo">
+
+        <span class="pricing-badge paid-price">Free Trial</span>
+    </div>
+
+    <h3>QuickBooks</h3>
+
+    <p>AI-powered accounting and financial management tool.</p>
+
+    <button class="favorite-btn" type="button">
+        ☆ Add to Favorites
+    </button>
+
+    <p><strong>Category:</strong> Accounting</p>
+
+    <button class="view-details-btn"
+            onclick="openToolDetails('QuickBooks')">
+        View Details
+    </button>
+
+    <a href="https://quickbooks.intuit.com/" target="_blank">
+        Visit Website
+    </a>
+</div>
+
+
+<div class="tool-card"
+     data-name="Khanmigo"
+     data-category="Education">
+
+    <div class="tool-card-top">
+        <img class="tool-logo-img"
+             src="https://logoapi.sh/icon/khanacademy.org.svg"
+             alt="Khan Academy Logo">
+
+        <span class="pricing-badge free-price">Free Options</span>
+    </div>
+
+    <h3>Khanmigo</h3>
+
+    <p>AI-powered learning assistant for students and teachers.</p>
+
+    <button class="favorite-btn" type="button">
+        ☆ Add to Favorites
+    </button>
+
+    <p><strong>Category:</strong> Education</p>
+
+    <button class="view-details-btn"
+            onclick="openToolDetails('Khanmigo')">
+        View Details
+    </button>
+
+    <a href="https://www.khanacademy.org/khan-labs" target="_blank">
+        Visit Website
+    </a>
+</div>
+
+
+<div class="tool-card"
+     data-name="Duolingo"
+     data-category="Education">
+
+    <div class="tool-card-top">
+        <img class="tool-logo-img"
+             src="https://logoapi.sh/icon/duolingo.com.svg"
+             alt="Duolingo Logo">
+
+        <span class="pricing-badge free-price">Free Options</span>
+    </div>
+
+    <h3>Duolingo</h3>
+
+    <p>Language learning platform with personalized learning and AI-powered features.</p>
+
+    <button class="favorite-btn" type="button">
+        ☆ Add to Favorites
+    </button>
+
+    <p><strong>Category:</strong> Education</p>
+
+    <button class="view-details-btn"
+            onclick="openToolDetails('Duolingo')">
+        View Details
+    </button>
+
+    <a href="https://www.duolingo.com/" target="_blank">
+        Visit Website
+    </a>
+</div>
+
+<!-- Gemini -->
+<div class="tool-card"
+     data-name="Gemini"
+     data-category="AI Productivity">
+
+    <div class="tool-card-top">
+        <img class="tool-logo-img"
+             src="https://logoapi.sh/icon/gemini.google.com.svg"
+             alt="Gemini Logo">
+
+        <span class="pricing-badge free-price">Free Options</span>
+    </div>
+
+    <h3>Gemini</h3>
+    <p>Google AI assistant for writing, learning, research and creative tasks.</p>
+
+    <button class="favorite-btn" type="button">
+        ☆ Add to Favorites
+    </button>
+
+    <p><strong>Category:</strong> AI Productivity</p>
+
+    <button class="view-details-btn"
+            onclick="openToolDetails('Gemini')">
+        View Details
+    </button>
+
+    <a href="https://gemini.google.com/" target="_blank">
+        Visit Website
+    </a>
+</div>
+
+<!-- Claude -->
+<div class="tool-card"
+     data-name="Claude"
+     data-category="AI Productivity">
+
+    <div class="tool-card-top">
+        <img class="tool-logo-img"
+             src="https://logoapi.sh/icon/claude.ai.svg"
+             alt="Claude Logo">
+
+        <span class="pricing-badge free-price">Free Options</span>
+    </div>
+
+    <h3>Claude</h3>
+    <p>AI assistant for writing, coding, analysis and problem solving.</p>
+
+    <button class="favorite-btn" type="button">
+        ☆ Add to Favorites
+    </button>
+
+    <p><strong>Category:</strong> AI Writing</p>
+
+    <button class="view-details-btn"
+            onclick="openToolDetails('Claude')">
+        View Details
+    </button>
+
+    <a href="https://claude.ai/" target="_blank">
+        Visit Website
+    </a>
+</div>
+
+<!-- DeepSeek -->
+<div class="tool-card"
+     data-name="DeepSeek"
+     data-category="AI Productivity">
+
+    <div class="tool-card-top">
+        <img class="tool-logo-img"
+             src="https://logoapi.sh/icon/deepseek.com.svg"
+             alt="DeepSeek Logo">
+
+        <span class="pricing-badge free-price">Free</span>
+    </div>
+
+    <h3>DeepSeek</h3>
+    <p>AI assistant for reasoning, coding, mathematics and research.</p>
+
+    <button class="favorite-btn" type="button">
+        ☆ Add to Favorites
+    </button>
+
+    <p><strong>Category:</strong> AI Coding</p>
+
+    <button class="view-details-btn"
+            onclick="openToolDetails('DeepSeek')">
+        View Details
+    </button>
+
+    <a href="https://www.deepseek.com/" target="_blank">
+        Visit Website
+    </a>
+</div>
+
+<!-- Perplexity -->
+<div class="tool-card"
+     data-name="Perplexity"
+     data-category="AI Productivity">
+
+    <div class="tool-card-top">
+        <img class="tool-logo-img"
+             src="https://logoapi.sh/icon/perplexity.ai.svg"
+             alt="Perplexity Logo">
+
+        <span class="pricing-badge free-price">Free Options</span>
+    </div>
+
+    <h3>Perplexity</h3>
+    <p>AI-powered search engine for finding information and research.</p>
+
+    <button class="favorite-btn" type="button">
+        ☆ Add to Favorites
+    </button>
+
+    <p><strong>Category:</strong> AI Search</p>
+
+    <button class="view-details-btn"
+            onclick="openToolDetails('Perplexity')">
+        View Details
+    </button>
+
+    <a href="https://www.perplexity.ai/" target="_blank">
+        Visit Website
+    </a>
+</div>
+
+<!-- Grok -->
+<div class="tool-card"
+     data-name="Grok"
+     data-category="AI Productivity">
+
+    <div class="tool-card-top">
+        <img class="tool-logo-img"
+             src="https://logoapi.sh/icon/grok.com.svg"
+             alt="Grok Logo">
+
+        <span class="pricing-badge free-price">Free Options</span>
+    </div>
+
+    <h3>Grok</h3>
+    <p>AI assistant for answering questions, research and creative tasks.</p>
+
+    <button class="favorite-btn" type="button">
+        ☆ Add to Favorites
+    </button>
+
+    <p><strong>Category:</strong> AI Productivity</p>
+
+    <button class="view-details-btn"
+            onclick="openToolDetails('Grok')">
+        View Details
+    </button>
+
+    <a href="https://grok.com/" target="_blank">
+        Visit Website
+    </a>
+</div>
+
+<!-- ChatGPT -->
+<div class="tool-card"
+     data-name="ChatGPT"
+     data-category="AI Productivity">
+
+    <div class="tool-card-top">
+        <img class="tool-logo-img"
+             src="https://logoapi.sh/icon/openai.com.svg"
+             alt="ChatGPT Logo">
+        <span class="pricing-badge free-price">Free Options</span>
+    </div>
+
+    <h3>ChatGPT</h3>
+    <p>AI assistant for writing, coding, learning and creative tasks.</p>
+
+    <button class="favorite-btn" type="button">
+        ☆ Add to Favorites
+    </button>
+
+    <p><strong>Category:</strong> AI Productivity</p>
+
+    <button class="view-details-btn"
+            onclick="openToolDetails('ChatGPT')">
+        View Details
+    </button>
+
+    <a href="https://chatgpt.com/" target="_blank">
+        Visit Website
+    </a>
+</div>
+
+<!-- Microsoft Copilot -->
+<div class="tool-card"
+     data-name="Microsoft Copilot"
+     data-category="AI Productivity">
+
+    <div class="tool-card-top">
+        <img class="tool-logo-img"
+             src="https://logoapi.sh/icon/copilot.microsoft.com.svg"
+             alt="Microsoft Copilot Logo">
+        <span class="pricing-badge free-price">Free Options</span>
+    </div>
+
+    <h3>Microsoft Copilot</h3>
+    <p>AI assistant for productivity, research and everyday tasks.</p>
+
+    <button class="favorite-btn" type="button">
+        ☆ Add to Favorites
+    </button>
+
+    <p><strong>Category:</strong> AI Productivity</p>
+
+    <button class="view-details-btn"
+            onclick="openToolDetails('Microsoft Copilot')">
+        View Details
+    </button>
+
+    <a href="https://copilot.microsoft.com/" target="_blank">
+        Visit Website
+    </a>
+</div>
+
+<!-- NotebookLM -->
+<div class="tool-card"
+     data-name="NotebookLM"
+     data-category="AI Productivity">
+
+    <div class="tool-card-top">
+        <img class="tool-logo-img"
+             src="https://logoapi.sh/icon/notebooklm.google.com.svg"
+             alt="NotebookLM Logo">
+        <span class="pricing-badge free-price">Free Options</span>
+    </div>
+
+    <h3>NotebookLM</h3>
+    <p>AI research assistant for understanding documents and notes.</p>
+
+    <button class="favorite-btn" type="button">
+        ☆ Add to Favorites
+    </button>
+
+    <p><strong>Category:</strong> AI Research</p>
+
+    <button class="view-details-btn"
+            onclick="openToolDetails('NotebookLM')">
+        View Details
+    </button>
+
+    <a href="https://notebooklm.google.com/" target="_blank">
+        Visit Website
+    </a>
+</div>
+
+<!-- Gamma -->
+<div class="tool-card"
+     data-name="Gamma"
+     data-category="AI Productivity">
+
+    <div class="tool-card-top">
+        <img class="tool-logo-img"
+             src="https://logoapi.sh/icon/gamma.app.svg"
+             alt="Gamma Logo">
+        <span class="pricing-badge free-price">Free Options</span>
+    </div>
+
+    <h3>Gamma</h3>
+    <p>AI tool for creating presentations, documents and websites.</p>
+
+    <button class="favorite-btn" type="button">
+        ☆ Add to Favorites
+    </button>
+
+    <p><strong>Category:</strong> AI Presentation</p>
+
+    <button class="view-details-btn"
+            onclick="openToolDetails('Gamma')">
+        View Details
+    </button>
+
+    <a href="https://gamma.app/" target="_blank">
+        Visit Website
+    </a>
+</div>
+
+<!-- QuillBot -->
+<div class="tool-card"
+     data-name="QuillBot"
+     data-category="AI Productivity">
+
+    <div class="tool-card-top">
+        <img class="tool-logo-img"
+             src="https://logoapi.sh/icon/quillbot.com.svg"
+             alt="QuillBot Logo">
+        <span class="pricing-badge free-price">Free Options</span>
+    </div>
+
+    <h3>QuillBot</h3>
+    <p>AI writing assistant for paraphrasing, grammar and editing.</p>
+
+    <button class="favorite-btn" type="button">
+        ☆ Add to Favorites
+    </button>
+
+    <p><strong>Category:</strong> AI Writing</p>
+
+    <button class="view-details-btn"
+            onclick="openToolDetails('QuillBot')">
+        View Details
+    </button>
+
+    <a href="https://quillbot.com/" target="_blank">
+        Visit Website
+    </a>
+</div>
+
+
+
+
+<div class="tool-card"
+     data-name="Ada Health"
+     data-category="Healthcare">
+
+    <div class="tool-card-top">
+        <img class="tool-logo-img"
+     src="https://logoapi.sh/icon/ada.com.svg"
+     alt="Ada Health Logo">
+        <span class="pricing-badge free-price">Free</span>
+    </div>
+
+    <h3>Ada Health</h3>
+
+    <p>AI-powered health assessment and symptom checker.</p>
+
+    <button class="favorite-btn" type="button">
+        ☆ Add to Favorites
+    </button>
+
+   <p><strong>Category:</strong> Healthcare</p>
+
+<button class="view-details-btn"
+        onclick="openToolDetails('Ada Health')">
+    View Details
+</button>
+
+<a href="https://ada.com/" target="_blank">
+    Visit Website
+</a>
+</div>
+
+
+            <p id="noResults" style="display: none;">
+                No tools found. Try another search.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 AI Tools Directory</p>
+    </footer>
+  
+<!-- Tool Details Popup -->
+
+<div id="toolPopup" class="tool-popup">
+
+    <div class="popup-content">
+
+        <button class="popup-close"
+                onclick="closeToolPopup()">
+            &times;
+        </button>
+
+        <div class="popup-header">
+
+            <img id="popupLogo"
+                 src="https://logoapi.sh/icon/plantix.net.svg"
+                 alt="Plantix Logo"
+                 class="popup-logo">
+
+            <div>
+                <h2 id="popupTitle">Plantix</h2>
+                <p id="popupCategory">Agriculture</p>
+            </div>
+
+        </div>
+
+       <div class="popup-image">
+    <img src="https://logoapi.sh/icon/plantix.net.svg"
+         alt="Plantix Logo">
+    <span>Plantix</span>
+</div>
+
+        <h3 id="popupSubtitle">
+            AI-powered plant disease detection
+        </h3>
+
+        <p id="popupDescription">
+            AI-powered plant disease detection and crop advice.
+        </p>
+
+        <hr>
+
+        <h3>Tool Information</h3>
+
+        <p><strong>Tool Name:</strong> <span id="popupInfoName">Plantix</span></p>
+
+        <p><strong>Category:</strong> <span id="popupInfoCategory">Agriculture</span></p>
+
+        <p><strong>Pricing:</strong> <span id="popupPricing">Check Price</span></p>
+
+        <a id="popupWebsite"
+           href="https://plantix.net/"
+           target="_blank"
+           rel="noopener noreferrer">
+            Visit Official Website ↗
+        </a>
+
+    </div>
+
+</div>
+
+<button id="backToTop">
+    ↑
+</button>
+    <script src="script.js"></script>
+
+</body>
+</html>
